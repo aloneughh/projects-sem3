@@ -1,0 +1,34 @@
+# CT VID LaneID Type AT WT
+1 201 N_S CAR 1 0
+2 202 N_S BUS 1 1
+6 203 E_S CAR 2 4
+6 204 E_S EMG 3 3
+
+========================================
+AGGREGATE SUMMARY STATISTICS
+========================================
+Total Simulation Timesteps: 27 s
+Total Vehicles Cleared: 4
+Total Vehicle-Units Cleared: 5
+Breakdown by Vehicle Type: CAR=2, BUS=1, EMG=1
+Breakdown by Approach: N=2, S=0, E=2, W=0
+Throughput (veh-units/min): 11.11
+
+--- Delay Metrics ---
+Overall Average Queue Delay (WT): 2.00 s
+Average Delay (CAR): 2.00 s
+Average Delay (BUS): 1.00 s
+Emergency Vehicle Average Delay (EMG): 3.00 s
+
+--- Queue & Spillback Metrics ---
+Max Queue Length per Lane (vehicle-units):
+  N_S: 3
+  S_S: 0
+  E_S: 2
+  W_S: 0
+Total Spillback Events: 0
+
+--- Signal Efficiency ---
+Total Phase Switches: 2
+Emergency Preemptions Executed: 1
+Green-Time Utilization: 14.29%
